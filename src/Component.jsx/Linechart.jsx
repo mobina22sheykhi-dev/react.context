@@ -6,7 +6,8 @@ import { LineChart,Line,XAxis,YAxis,CartesianGrid,Tooltip,Legend,ResponsiveConta
 
 const Linchart=()=>{
      const{transactions}=useContext(TransactionContext)
-    const data=transactions.map((item)=>
+     const transactionline=transactions.slice(-1)
+    const data=transactionline.map((item)=>
     (
         {data:item.data,
             income:item.type==="درآمد"?Number(item.amount):0,
@@ -19,7 +20,7 @@ const Linchart=()=>{
         relative w-full ">
        <div className="linchart
 
-       absolute top-[290px] right-[56%] h-[300px] w-[40%]
+       absolute top-[150px] right-[57%] h-[300px] w-[40%]
    min-h-[300px]  ">
 <ResponsiveContainer width="55%" height="80%"  >
     

@@ -1,13 +1,14 @@
 import { TransactionContext } from "./Context"
 import { useContext } from "react"
 
-import { PieChart,Pie,Tooltip,Legend, ResponsiveContainer,CartesianGrid} from "recharts"
+import { PieChart,Pie,Tooltip,Legend, ResponsiveContainer,CartesianGrid,LabelList} from "recharts"
 
 
 
 const Pichart=()=>{
   const{transactions}=useContext(TransactionContext)
-  const data=transactions.map(item=>(
+  const lasTransaction=transactions.slice(-1)
+  const data=lasTransaction.map(item=>(
     {
         category:item.category,
         amount:item.amount
@@ -18,15 +19,16 @@ const Pichart=()=>{
     return(
 <>
 
-<div className=" divpiechart
- absolute top-[130px] left-[80px]  ">
+<div className="
+ divpiechart
+ absolute top-[130px] left-[60px]  ">
 <div className="piechart
 hover:scale-110
 transition-transform duration-500
 ">
 <ResponsiveContainer  width={300} height={200} >
   {transactions.lenght > 0 &&(
-    <Pichart transactions={transactions}/>
+    <Pichart transactions={transactions.slice(-1)}/>
   )}
 <PieChart>
 <Pie data={data}
@@ -34,12 +36,12 @@ dataKey="amount"
 nameKey="category"
 cx="50%"
 cy="50%"
-fill="red"
-outerRadius={50}
+fill="#1e3ea7d7"
+outerRadius={70}
 startAngle={0}
-endAngle={360}
-
-/>
+endAngle={360}>
+<LabelList fill="black"/>
+</Pie>
   
 <Tooltip/>
 <Legend

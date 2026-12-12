@@ -1,7 +1,10 @@
-import "./Style/Style.css"
+import "./Style/Stylemediatransaction.css"
+import "./Style/Styletransactionlist.css"
+import Categoryi from "./Categoryicon"
 import { TransactionContext } from "./Context"
 import { useContext } from "react"
-import { use, useState } from "react"
+import {  useState } from "react"
+
 
 
 
@@ -9,6 +12,7 @@ import { use, useState } from "react"
 const Managemant=()=>{
 const{add}=useContext(TransactionContext)
    const{transactions,setTransactions}=useContext(TransactionContext)
+    const transactionlength=transactions[transactions.length-1]
 
    const [title,setTitle]=useState("")
 
@@ -24,7 +28,7 @@ const{add}=useContext(TransactionContext)
 
   const [type,setType]=useState("هزینه")
 
-   
+  
 
   const submit=(e)=>{
     e.preventDefault()
@@ -42,7 +46,7 @@ const{add}=useContext(TransactionContext)
 
 add(newtransaction)
 
-    setTransactions([newtransaction])
+   
   }
 
    
@@ -65,50 +69,56 @@ add(newtransaction)
   
          
        <>
+   {transactionlength &&(
     
-              {transactions.map((item)=>(
-              
-    <div className="flex justify-end  max-h-[0]  h-auto relative">
-<div className=" 
-flex   justify-center items-center text-right p-[20px] 
- rounded-lg absolute top-[80px]"> 
+       <div className="elements">
+    <div className="countent">
+    
+      <div className="count">
+      <div className="divtitle">
+         
+       
+      <p className="title">{transactionlength.title}</p>
+      <div className="categoryi">
+       <div className="categori">
+      <Categoryi Category={transactionlength.category}/>
 
-<div className="divlist">
-   <div className="divmap  w-[300px] h-[300px] 
-   hover:font-bold
+      </div>
+      </div>
+       <p className="category">{transactionlength.category}</p>
+      
+      </div>
    
-   grid grid-cols-2  border border-gray-400 border-solid w-[430px]
-   h-[380px] p-[30px] rounded-xl border-8 border-double bg-gray-200
-   text-lg font-mono 
-  "> 
-      <h1 className="h1
-      text-green-700 font-bold text-center mb-[30px] text-2xl
-      ml-[80px] font-sans text-3xl">
-      {item.type}</h1>
-
-
-   <p className=" break-words mt-[60px] dir-rtl "></p>{item.title}<span>:عنوان</span>
+      <div className="divtype">
+       <p className="type">{transactionlength.type}</p>
+         
+       </div>
+    <div className="divdate">
+      < p className="amount">{Number((transactionlength.amount)/10).toLocaleString("fa-IR")}تومان</p>
+       
+        
+       <p className="date">{transactionlength.date}</p>
+      </div>
+      </div>
     
-        <p className=" break-words">{item.date}</p><span>:تاریخ</span>
-        <p className=" break-words">{item.amount}</p><span>:مبلغ</span> 
-        <p className=" break-words"> {item.category}</p><span>:دسته بندی</span> 
-        </div>
+      </div>
+         
          </div>
-        
-        
-   </div>
-  </div>
-    ))}
+         
+  
+   )}
     
   
        <div className="divform 
-       border border-solid w-[400px] h-[480px] rounded-2xl
-       ml-[30px] mt-[20px] border-gray-300 bg-gray-100 shadow-xl
- absolute left-[370px] top-[10px] " >
+       border border-solid w-[400px] h-[480px] rounded-2xl 
+       ml-[30px] mt-[20px]  bg-gray-300 shadow-xl
+ absolute left-[360px] top-[10px] " >
+
            <h1 className="h1form
+
            mt-[30px] ml-[20px] 
-           font-bold text-gray-500 font-sana text-lg
-   mt-[3px] rounded-full p-[10px] text-center">مدیریت هزینه و درآمد</h1>
+           font-bold text-blue-900 font-sana text-lg
+   mt-[3px] rounded-full p-[10px] text-center ">مدیریت هزینه و درآمد</h1>
     
    
    
@@ -116,17 +126,22 @@ flex   justify-center items-center text-right p-[20px]
 className="form
 
 flex flex-col  gap-[15px] border border-solid  w-[325px] h-[398px]
-pt-[20px] pl-[90px] mt-[10px] ml-[40px] border-gray-100 rounded-2xl
-bg-gradient-to-r from-red-300 to-green-200 shadow-xl transition-transform duration-500
-ease-in-out hover:scale-[1.02] hover:border-yellow-600 transition-colors duration-300
+
+pt-[20px] pl-[90px] mt-[10px] ml-[40px] border-gray-100 rounded-2xl border-[2px]
+
+bg-gradient-to-r from-blue-200 to-gray-400 shadow-xl transition-transform duration-500
+ease-in-out hover:scale-[1.02] hover:border-blue-800 transition-colors duration-300
  mt-[0] absolute bottom-[30px] "
  >
- <div className="input mt-[10px] flex flex-col gap-[10px]">
+
+
+ <div className="divinput
+  mt-[10px] flex flex-col gap-[10px]">
 <input  className="border border-black rounded-lg w-[150px]
-pb-[5px] text-center bg-orange-100  mt-[10px] border-blue-300"
+pb-[5px] text-center bg-blue-100 mt-[10px] border-blue-300"
 
 
- onChange={(e)=>setTitle(e.target.value)}value={title} type="text" placeholder="*عنوان تراکنش"/>
+ onChange={(e)=>setTitle(e.target.value)}value={title} type="text" placeholder="عنوان "/>
 
 <input className="border border-black rounded-full w-[150px]
 
@@ -135,13 +150,13 @@ pb-[5px] text-center bg-orange-100  mt-[10px] border-blue-300"
   type="date" value={date} onChange={(e)=>setDate(e.target.value)}/>
 
 <input  className="border border-black rounded-full w-[150px]
- pb-[5px]  text-center bg-orange-100 border-blue-300" 
+ pb-[5px]  text-center bg-blue-100 border-blue-300" 
 
-  placeholder="$مبلغ "type="number" value={amount} onChange={(e)=>setAmount(e.target.value)} /> 
+  placeholder="تومان"  value={amount} onChange={(e)=>setAmount(e.target.value)} /> 
 
 <select value={setSelectcategory}   onChange={ (e)=>setSelectcategory(e.target.value)}
 
- className="border border-black rounded-full w-[150px]
+ className="border border-black rounded-full w-[150px] bg-gray-300
  pb-[5px] " 
  >
 
@@ -156,7 +171,7 @@ pb-[5px] text-center bg-orange-100  mt-[10px] border-blue-300"
     )}
 </select>
 
-<select  className="border border-black rounded-full w-[150px]
+<select  className="border border-black rounded-full w-[150px] bg-gray-300
 
  pb-[5px] " value={type} onChange={(e)=>setType(e.target.value) }>
 
@@ -168,23 +183,23 @@ pb-[5px] text-center bg-orange-100  mt-[10px] border-blue-300"
 <div>
 <p>افزودن دسته بندی سفارشی</p>
 <input className="border border-blue-300 border-dotted rounded-xl
-mt-[10px] focus:bg-orange-200 border-2"
+mt-[10px] focus:bg-orange-200 border-2 "
   type="text" value={category} onChange={(e)=>setcategory(e.target.value)}
-/>
+ />
 
 
 <button onClick= {addcategory}
   
 
- className=" border border-solid border-black w-[21px] h-[20px]
+ className=" border border-solid border-red-400 w-[21px] h-[20px] 
 
- rounded-md leading-none ml-[10px] border-[2px] bg-green-300"> + </button>
+ rounded-md leading-none ml-[10px] border-[2px] bg-gray-400"> + </button>
 
 </div>
 
 <button className="m-auto ml-[30px] border border-dashed border-black
-mb-[20px]
-rounded-lg p-[10px] bg-lime-200 border-rose-600 border-2 ">ثبت تراکنش</button>
+mt-[10px]
+rounded-lg p-[10px] bg-blue-400 border-rose-600 border-2 ">ثبت تراکنش</button>
 
 </div>
 </form>

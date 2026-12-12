@@ -1,0 +1,86 @@
+.countent{
+    display: flex;
+    justify-content: end;
+   
+}
+.count{
+  display: flex;
+
+ border: solid 3px rgba(160, 190, 248, 0.915);
+ background-color: rgba(160, 168, 203, 0.566);
+
+ width: 300px;
+ height: 130px;
+ border-radius: 10px;
+ margin-right: 20px;
+direction: rtl;
+font-size: small;
+
+}
+
+.divtitle{
+   display: flex;
+   flex-direction: column;
+   margin-right: 55px;
+   margin-top: 25px;
+}
+.title{
+    font-weight: bold;
+    font-size: 20px
+  
+}
+.category{
+    font-size: 13px;
+    color: rgba(30, 27, 27, 0.796);
+      text-align: center;
+}
+
+.divtype{
+
+margin: auto;
+
+}
+.type{
+    margin-top: 50px;
+font-size:15px;
+border:double rgb(0, 0, 0);
+height: 30px;
+border-color: rgba(57, 132, 136, 0.816);
+color: rgb(2, 92, 59);
+border-radius: 5px;
+width: 60px;
+font-weight: bold;
+padding-right: 3px;
+text-align: center;
+
+}
+.divamount{
+     margin-top: 20px;
+     margin-left: 15px;
+}
+.amount{
+    font-weight: bold;
+    font-size: medium;
+    color: rgb(146, 19, 19);
+    margin-bottom: 10px;
+    margin-top: 15px;
+    margin-left: 10px;
+}
+.categori{
+ position: relative;
+}
+.categoryi{
+position: absolute;
+right: 40px;
+bottom: 30px;
+}
+
+
+
+
+
+
+
+
+
+

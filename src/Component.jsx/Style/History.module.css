@@ -1,0 +1,109 @@
+.divcontent{
+  display: flex;
+  justify-content: center;
+  position: relative;
+flex-direction: column;
+gap: 10px;
+
+
+top:110px;
+
+margin-right: 25px;
+
+}
+.countt{
+  border: solid 2px rgb(227, 227, 234);
+  width:400px;
+  background-color: rgba(67, 105, 138, 0.832);
+  border-radius: 10px;
+   width: 500px;
+
+height:  100px;
+}
+
+
+.titlecategory{
+  display: flex;
+    justify-content: end;
+ 
+}
+.element{
+  display: flex;
+flex-direction: column;
+margin-top: 20px;
+margin-right: 50px;
+}
+.itemtitle{
+  font-size: 20px;
+  font-weight: bold;
+}
+.divtype{
+position: relative;
+ 
+}
+.itemtype{
+  
+  border: solid rgba(20, 167, 167, 0.734);
+  background-color: rgba(77, 153, 104, 0.792);
+  position: absolute;
+ left: 200px;
+bottom: 10px;
+ width: 80px;
+text-align: center;
+
+  border-radius:50px;
+}
+
+
+.amount{
+  color: rgb(132, 19, 19);
+  font-size:medium ;
+ font-weight: bold;
+}
+
+.itemdate{
+display: flex;
+flex-direction: column;
+position: absolute;
+bottom: 0px;
+margin-left: 20px;
+margin-top: 20px;
+}
+.date{
+  font-size: small;
+}
+@media (max-width:700px) {
+
+
+  .countt{
+    width: 200px;
+    height: 200px;
+    margin-bottom: 1px;
+right:  5px;
+   position:relative;
+   margin-right: 20px;
+  }
+  .divhistoryinput{
+    position: relative;
+   right:  100px;
+  
+  }
+ 
+.amountdate{
+  position: relative;
+  top: 70px;
+}
+.itemtype{
+  position: relative;
+  left: 60px;
+ width: 50px;
+ top: 10px;
+}
+ .divexpensepiechart{
+  position: relative;
+left:  70px;
+top: 160px;
+}
+
+}
+
