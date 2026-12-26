@@ -3,6 +3,7 @@ import {Link} from "react-router-dom"
 import { Drawer } from "@mui/material";
 import { IconButton } from "@mui/material";
 import { MenuIcon, Scale } from "lucide-react";
+import Wallet from "./Pages/Wallets";
 import List from "@mui/material/List";
 import ListItemButton from "@mui/material/ListItemButton";
 import ListItemText from "@mui/material/ListItemText";
@@ -24,8 +25,18 @@ export const Sidebar=()=>{
 <ListItemButton component={Link} to="/history">
     <ListItemText primary="تاریخچه تراکنش ها"sx={{textAlign:"center",
     }}/>
+  
 </ListItemButton>
 
+<ListItemButton component={Link} to="/reminder">
+      <ListItemText primary="یادآوری ها" sx={{textAlign:"center",mt:6, 
+      
+      }}/>
+
+</ListItemButton>
+<ListItemButton component={Link} to="/wallets">
+<ListItemText primary="حساب ها" sx={{textAlign:"center",width:20}}/>
+</ListItemButton>
 
   </List>
 

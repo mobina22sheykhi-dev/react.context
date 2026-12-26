@@ -6,6 +6,7 @@ import Filter from "./Filterlist"
 import { useSelector } from "react-redux"
 import Searchuser from "../Search"
 
+
 const History=(
 
 )=>{
@@ -38,9 +39,11 @@ const display =filter.length>0? filter:transactions
 
   
     return(<>
+    
     <Filter />
+   
          <Searchuser />
-         
+        
   <div className={styles.divcontent}>
          {search.trim()!==""&& display.length=== 0 &&(<p>نتیجه ای یافت نشد</p>)}
      

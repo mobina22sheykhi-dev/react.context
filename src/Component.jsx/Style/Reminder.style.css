@@ -1,0 +1,83 @@
+.divreminder{
+    display: flex;
+  align-items: center;
+  flex-direction: column;
+  border: dotted 5px rgba(9, 45, 164, 0.737);
+
+  width: 400px;
+  height: 330px;
+  margin: auto;
+  margin-top: 80px;
+  border-radius: 30px;
+  background-color: rgba(168, 255, 255, 0.564);
+}
+.h1reminder{
+    margin-bottom: 20px;
+    margin-top: 30px;
+}
+.inputtitlereminder{
+    width: 250px;
+    margin-bottom: 20px;
+}
+.inputamountereminder{
+    margin-bottom: 20px;
+       width: 250px;
+}
+.inputdatereminder{
+    width: 250px;
+    margin-bottom: 20px;
+}
+.selectreminder{
+    width: 250px;
+    margin-bottom: 20px;
+}
+.buttonreminder{
+    border: 2px solid rgb(66, 70, 70);
+    width: 100px; 
+    border-radius: 15px;
+    padding: 5px;
+    margin-top: 5px;
+   
+    background-color: rgba(254, 255, 220, 0.867);
+  
+}
+@media(max-width:600px){
+.divreminder{
+    width: 180px;
+    height: 290px;
+    margin-right: 20px;
+}
+
+.inputtitlereminder{
+    width: 140px;
+    
+}
+.inputamountereminder{
+    width: 140px;
+}
+.inputdatereminder{
+    width: 140px;
+}
+.selectreminder{
+    width: 140px;
+}
+
+.bell{
+position: relative;
+
+}
+.divbordernotification{
+    width: 120px;
+    height: 230px;
+    height: auto;
+
+}
+.buttonreminder{
+    width: 90px;
+    height: 30px;
+  position: relative;
+  bottom: 15px;
+font-size: small;
+}
+
+}

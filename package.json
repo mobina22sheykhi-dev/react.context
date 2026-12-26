@@ -16,7 +16,8 @@
     "@reduxjs/toolkit": "^2.16.0",
     "@zentauri-ui/zentauri-components": "^3.0.1",
     "border-beam": "^1.4.1",
-    "lucide-react": "^1.89.0",
+    "jspdf-autotable": "^5.0.9",
+    "lucide-react": "^1.95.0",
     "next-persian-fonts": "^1.5.0",
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
@@ -27,7 +28,7 @@
   },
   "devDependencies": {
     "@eslint/js": "^10.0.1",
-    "@types/react": "^19.3.0",
+    "@types/react": "^19.3.4",
     "@types/react-dom": "^19.3.0",
     "@vitejs/plugin-react": "^6.3.0",
     "autoprefixer": "^10.7.1",

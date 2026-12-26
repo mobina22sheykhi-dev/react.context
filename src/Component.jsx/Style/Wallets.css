@@ -1,0 +1,167 @@
+.divwallet{
+   
+ display: flex;
+ justify-content: start;
+ 
+  width: 430px;
+margin-left: 100px;
+  height: 390px;
+border-radius: 20px;
+margin-top: 20px;
+width:310px;
+
+
+
+
+
+}
+.h2wallet{
+    border: double rgb(32, 51, 156) ;
+    width: 300px;
+    border-radius: 10px;
+    margin-left: 13px;
+    padding: 10px;
+    background-color: rgb(206, 232, 255);
+    text-align: center;
+margin-top: 20px;
+  
+}
+.divArrow{
+    display: flex;
+ position: relative;
+ right: 490px;
+ margin: auto;
+ width: 80px;
+ height: 70px;
+ border-radius: 10px;
+ padding: 10px;
+font-size: 15px;
+border: solid 1px;
+width: 70px;
+height: 80px;
+border-color: rgb(115, 118, 121);
+background-color: rgba(172, 197, 247, 0.719);
+
+}
+.divshowtransfer{
+  display: grid;
+
+row-gap: 20px;
+  place-content: center;
+  justify-items: center;
+  position: relative;
+  right: 195%;
+  top: 100px;
+padding: 40px;
+height: 360px;
+margin-top: 40px;
+border-radius: 20px;
+  background-color: rgba(241, 241, 241, 0.822);
+
+}
+.buttonshowtransfer{
+padding: 2px;
+border: double;
+border-radius: 5px;
+background-color: rgba(116, 207, 128, 0.664);
+font-family:Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+width: 80px;
+}
+.inputshowtransfer{
+  border-radius: 10px;
+  width: 140px;
+}
+.selectshowtransfer{
+  width: 140px;
+  border-radius: 10px;
+  font-size:medium;
+  text-align: center;
+  padding: 5px;
+  font-family:Georgia, 'Times New Roman', Times, serif;
+  border: dotted rgb(111, 110, 110);
+  background-color: rgba(255, 233, 210, 0.715);
+}
+.selectshowtransfer2{
+  width: 140px;
+  border-radius: 10px;
+  font-size:medium;
+  text-align: center;
+  padding: 5px;
+  font-family:Georgia, 'Times New Roman', Times, serif;
+border: dotted rgb(111, 110, 110);
+  background-color: rgba(255, 233, 210, 0.715);
+}
+
+@media(max-width:700px){
+
+.divwallet{
+
+position: relative;
+row-gap: 90px;
+display: flex;
+flex-direction: column;
+align-items: center;
+margin-top: 0;
+
+
+
+
+
+}
+.inputshowtransfer{
+  width: 120px;
+  margin-bottom: 10px;
+}
+   .h2wallet{
+    position: absolute;
+    right: 140px;
+    width: 190px;
+    height: 80px;
+
+    font-size: small;
+   }
+   .divArrow{
+    position:sticky;
+left: 140px;
+bottom:  160px;
+   }
+  
+.divshowtransfer{
+position: sticky;
+bottom: 175px;
+
+
+margin-top: 0;
+
+width: 200px;
+height: 240px;
+
+font-size: smaller;
+
+}
+.buttonshowtransfer{
+position: relative;
+bottom: 30px;
+height: 18px;
+width: 90px;
+padding: 2px;
+font-size: smaller;
+width: 30px;
+border: solid 1px;
+margin-top: 5px;
+}
+.selectshowtransfer2{
+ padding: 1px;
+
+}
+
+  .hedershowtransfer{
+font-size: small ;
+position: relative;
+top: 20px;
+  }
+.selectshowtransfer{
+padding: 1px;
+}
+
+}

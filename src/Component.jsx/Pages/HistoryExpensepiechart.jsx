@@ -37,7 +37,7 @@ nameKey="category"
 cx="50%"
 cy="50%"
 fill="#ae1736"
-outerRadius={130}
+outerRadius={120}
 startAngle={0}
 endAngle={360}>
 <LabelList content={({x,y,index})=>(

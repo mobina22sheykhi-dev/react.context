@@ -17,7 +17,7 @@ function App() {
   return(
     <>
     <div className="divtransactions
-    relative top-[25px] left-[10%]">
+    relative top-[40px] left-[10%]">
 <h1 className="text-md text-gray-500 font-mono border 
 border-solid border-gray-400 border-2 w-[110px] h-[30px] text-center
 rounded-lg  bg-blue-100 ">Transaction</h1>
